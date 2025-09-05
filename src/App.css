@@ -1,0 +1,66 @@
+.navigation{    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center ;
+    width: 100%;
+    z-index: 1000;
+    margin: 20px;
+    padding: 12px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    color: aqua;
+}
+.logo{color: aqua;}
+.navbar{
+    color: aqua;
+    margin: 5px;
+    float: right;
+}
+.hero{background: #22C1C3;
+background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+padding: 50px;
+}
+h1{color: blueviolet; text-align: center;}
+.profile{color: blueviolet; text-align: center;}
+
+         .btn {background-image: linear-gradient(to right, #C9FFBF 0%, #FFAFBD  51%, #C9FFBF  100%)}
+         .btn {
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+          }
+
+          .btn:hover {
+            background-position: center; /* change the direction of the change here */
+            color: #fff;
+            text-decoration: none;
+          }
+          .about{background-color: #FFAFBD;}
+          h2{color: aquamarine; text-align: center;}
+         img{max: height 10px; max: width 10px;
+        padding: 0;
+     margin: 200px;
+     
+    }
+    .text{color: #7d095a; text-align: center;}
+.skills{background-color: antiquewhite; padding: 10px;
+box-shadow: 0 0 20px #7d095a;
+border-radius: 100%;
+}
+#projects{background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);}
+.dark-mode {
+  background-color: #020024; color: azure;
+}
+button, p{
+font: size 2rem;
+}
+.contact{background-color: #020024; color: azure;}
+.contactinfo{text-align: center;}
+.submit{background-color: #22C1C3; text-align: center;}
